@@ -1,3 +1,3 @@
 ## abapGit
 
-## First Example
+## First Steps
