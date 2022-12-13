@@ -4,8 +4,8 @@ Copy the repository url:
 https://github.com/oblomov-dev/abap2ui5.git
 
 | Cloud System (ABAP Cloud) | On-Premise Systems (ABAP Standard) |
-|----------|:-------------:|------:|
-| [col 1 is](https://docs.abapgit.org/guide-online-install.html) |  [left-aligned](https://developers.sap.com/tutorials/abap-environment-abapgit.html)|
+|----------|:-------------:|
+| (https://docs.abapgit.org/guide-online-install.html) | [left-aligned](https://developers.sap.com/tutorials/abap-environment-abapgit.html)|
 
 ## Initial Start
 Cloud System (ABAP Cloud):
