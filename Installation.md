@@ -20,7 +20,7 @@ Then start the url and the landing page is loaded: <br>
 
 The abap2ui5 project is now installed successfully. You have two demo applications to get an overview of the functionality of the framework. <br> Next we can start building our first own ui5 application.
 
-## 3. Develope your first own ui5 application
+## 3. Develope your first UI5 application
 Create a new abap class and use the following sample code:
 
 ``` ABAP
