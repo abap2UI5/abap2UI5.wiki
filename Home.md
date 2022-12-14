@@ -2,5 +2,5 @@ Welcome to the abap2ui5 wiki!
 
 ## Wiki
 1. [Installation & First Start](https://github.com/oblomov-dev/abap2ui5/wiki/Installation "The best search engine for privacy")
-2. [More functionality](https://github.com/oblomov-dev/abap2ui5/wiki/Installation "The best search engine for privacy")
+2. [Configuration](https://github.com/oblomov-dev/abap2ui5/wiki/Installation "The best search engine for privacy")
 2. [How does this work?](https://github.com/oblomov-dev/abap2ui5/wiki/Installation "The best search engine for privacy")
