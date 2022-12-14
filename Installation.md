@@ -18,5 +18,5 @@ Then start the url and the landing page is loaded: <br>
 
 The abap2ui5 project is now installed successfully, next we can start building our first own ui5 application.
 
-## (3) Develope your first own ui5 application
+## 3. Develope your first own ui5 application
 
