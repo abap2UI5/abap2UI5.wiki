@@ -79,4 +79,5 @@ CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
 
 ENDCLASS.
 
-``` ABAP
+```
+[For a more detailed example, you can also use this code](https://github.com/oblomov-dev/abap2ui5/blob/main/src/90/z2ui5_cl_app_demo_02.clas.abap)
