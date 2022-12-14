@@ -78,4 +78,5 @@ CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
   ENDMETHOD.
 
 ENDCLASS.
+
 ``` ABAP
