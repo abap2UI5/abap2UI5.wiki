@@ -16,7 +16,7 @@ Cloud System (ABAP Cloud): <br>
 Then start the url and the landing page is loaded: <br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
 
-The abap2ui5 project is now installed successfully, next we can start building our first own ui5 application.
+The abap2ui5 project is now installed successfully. You have two demo applications to get an overview of the functionality of the framework. <br> Next we can start building our first own ui5 application.
 
 ## 3. Develope your first own ui5 application
 Create a new abap class and use the following sample code:
