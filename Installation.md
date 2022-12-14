@@ -80,7 +80,8 @@ CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
 ENDCLASS.
 
 ```
-[For a more detailed example, you can also use this code](https://github.com/oblomov-dev/abap2ui5/blob/main/src/90/z2ui5_cl_app_demo_02.clas.abap)
+[For a more detailed example, you can also use this code](https://github.com/oblomov-dev/abap2ui5/blob/main/src/90/z2ui5_cl_app_demo_02.clas.abap)<br>
 Next fill in the classname in the abap2ui5 landing page from above.
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
-A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).
+A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
+Thats all! Now you can start playing around and change for example the view or implement your own logic in the controller. Have fun!
