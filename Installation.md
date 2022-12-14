@@ -85,3 +85,7 @@ Next fill in the classname in the abap2ui5 landing page from above.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
 A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
 Thats all! Now you can start playing around and change for example the view or implement your own logic in the controller. Have fun!
+
+## 4. Configuration
+You have the possibility to change some framework parameters by changing the following attributes of the class Z2ui5_CL_HTTP_HANDLER:
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/102328295/207592136-9b5c9215-2c04-4a9a-a246-5b661f34d86f.png">
