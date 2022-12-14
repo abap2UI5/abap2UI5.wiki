@@ -7,7 +7,7 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 |https://docs.abapgit.org/guide-online-install.html|https://developers.sap.com/tutorials/abap-environment-abapgit.html|
 
 ## 2. Start the abap2ui5 framework
-Next we have to find the HTTP Endpoint of the abap2ui5 repository on your system.<br>
+Next we have to find the HTTP Endpoint of the abap2ui5 repository on the system.<br>
 On-Premise System (ABAP Standard):<br>
 <img width="1264" alt="image" src="https://user-images.githubusercontent.com/102328295/207576113-f6664783-42a1-45c0-b128-3ce7c16659f8.png">
 Cloud System (ABAP Cloud): <br>
