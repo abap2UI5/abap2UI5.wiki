@@ -9,9 +9,9 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 ## 2. Start the abap2ui5 framework
 Next we have to find the HTTP Endpoint of the abap2ui5 repository on the system.<br>
 On-Premise System (ABAP Standard):<br>
-<img width="1264" alt="image" src="https://user-images.githubusercontent.com/102328295/207576113-f6664783-42a1-45c0-b128-3ce7c16659f8.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/102328295/207576113-f6664783-42a1-45c0-b128-3ce7c16659f8.png">
 Cloud System (ABAP Cloud): <br>
-<img width="1264" alt="image" src="https://user-images.githubusercontent.com/102328295/207576136-971e786c-0e31-4542-a177-812ac1ab649b.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/102328295/207576136-971e786c-0e31-4542-a177-812ac1ab649b.png">
 <br>
 Then start the url and the landing page is loaded: <br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
@@ -19,4 +19,63 @@ Then start the url and the landing page is loaded: <br>
 The abap2ui5 project is now installed successfully, next we can start building our first own ui5 application.
 
 ## 3. Develope your first own ui5 application
+Create a new abap class and use the following sample code:
 
+``` ABAP
+CLASS z2ui5_cl_app_demo_01 DEFINITION PUBLIC.
+
+  PUBLIC SECTION.
+
+    INTERFACES z2ui5_if_app.
+
+    DATA product TYPE string.
+    DATA quantity TYPE string.
+
+    DATA check_initialized TYPE abap_bool.
+
+ENDCLASS.
+
+CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
+
+  METHOD z2ui5_if_app~on_event.
+
+    "set initial values
+    IF check_initialized = abap_false.
+      check_initialized = abap_true.
+
+      product = 'tomato'.
+      quantity = '500'.
+    ENDIF.
+
+
+    "user event handling
+    CASE client->event( )->get_id( ).
+
+      WHEN 'BUTTON_POST'.
+        "do something
+        client->popup( )->message_toast( |{ product } { quantity } ST - GR successful| ).
+
+    ENDCASE.
+
+  ENDMETHOD.
+
+  METHOD z2ui5_if_app~set_view.
+
+    "define selection screen
+    view->factory_selscreen_page( title = 'My ABAP Application'
+        )->begin_of_block( 'Selection Screen Title'
+            )->begin_of_group( 'Stock Information'
+
+                )->label( 'Product'
+                )->input( product
+
+                )->label( 'Quantity'
+                )->input( quantity
+
+                )->button( text = 'Post Goods Receipt' on_press_id = 'BUTTON_POST'
+       ).
+
+  ENDMETHOD.
+
+ENDCLASS.
+``` ABAP
