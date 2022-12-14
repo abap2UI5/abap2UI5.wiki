@@ -3,7 +3,7 @@ Install the abap2ui5 project with abapgit on your abap system. <br>
 Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 
 |On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
-|----------|:-------------:|
+|----------|-------------|
 |https://docs.abapgit.org/guide-online-install.html|https://developers.sap.com/tutorials/abap-environment-abapgit.html|
 
 ## Initial Start
