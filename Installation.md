@@ -13,8 +13,8 @@ Cloud System (ABAP Cloud): <br>
 <br>
 On-Premise System (ABAP Standard):<br>
 Go to transaction SICF and search for the following icf node:<br>
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697138-2515a258-43a4-45f1-84d3-66fb57f1ccee.png">
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697214-3c0a77a6-b31a-440b-aaec-677af86ce01b.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697138-2515a258-43a4-45f1-84d3-66fb57f1ccee.png"><br>
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697214-3c0a77a6-b31a-440b-aaec-677af86ce01b.png"><br>
 (2/2) Then start the url and the landing page is loaded: <br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
 
