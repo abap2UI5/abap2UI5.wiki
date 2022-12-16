@@ -87,4 +87,5 @@ ENDCLASS.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
 (3/3) A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/102328295/208096051-8d58992a-76f2-4e28-b8d4-e9432926a393.png">
+<br>
 Thats all! Now you can start playing around and change for example the view or implement your own logic in the controller. Have fun!
