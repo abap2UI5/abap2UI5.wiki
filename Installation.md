@@ -21,7 +21,7 @@ Then start the url and the landing page is loaded: <br>
 The abap2ui5 project is now installed successfully. You have two demo applications to get an overview of the functionality of the framework. <br> Next we can start building our first own ui5 application.
 
 ## 3. Develope your first UI5 application
-Create a new abap class and use the following sample code:
+(1/3) Create a new abap class and use the following sample code:
 
 ``` ABAP
 CLASS z2ui5_cl_app_demo_01 DEFINITION PUBLIC.
@@ -83,7 +83,8 @@ ENDCLASS.
 
 ```
 [For a more detailed example, you can also use this code](https://github.com/oblomov-dev/abap2ui5/blob/main/src/90/z2ui5_cl_app_demo_02.clas.abap)<br>
-Next fill in the classname in the abap2ui5 landing page from above.
+(2/3) Next fill in the classname in the abap2ui5 landing page from above.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
-A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
+(3/3) A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/102328295/208096051-8d58992a-76f2-4e28-b8d4-e9432926a393.png">
 Thats all! Now you can start playing around and change for example the view or implement your own logic in the controller. Have fun!
