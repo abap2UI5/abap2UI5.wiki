@@ -8,13 +8,12 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 
 ## 2. Start the abap2ui5 landing page
 (1/2) Next we have to find the HTTP Endpoint of the abap2ui5 repository on the system.<br>
-On-Premise System (ABAP Standard):<br>
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697138-2515a258-43a4-45f1-84d3-66fb57f1ccee.png">
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697214-3c0a77a6-b31a-440b-aaec-677af86ce01b.png">
-
 Cloud System (ABAP Cloud): <br>
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/102328295/207576136-971e786c-0e31-4542-a177-812ac1ab649b.png">
 <br>
+On-Premise System (ABAP Standard):<br>
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697138-2515a258-43a4-45f1-84d3-66fb57f1ccee.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697214-3c0a77a6-b31a-440b-aaec-677af86ce01b.png">
 (2/2) Then start the url and the landing page is loaded: <br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
 
