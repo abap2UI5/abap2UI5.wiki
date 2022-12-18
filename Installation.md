@@ -8,10 +8,10 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 
 ## 2. Start the abap2ui5 landing page
 1. Next we have to find the HTTP Endpoint of the abap2ui5 repository on the system.<br>
-**Cloud System (ABAP Cloud):** <br>
+**Cloud System (ABAP Cloud):**<br>
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/102328295/207576136-971e786c-0e31-4542-a177-812ac1ab649b.png">
 <br>
-**On-Premise System (ABAP Standard):** <br>
+**On-Premise System (ABAP Standard):**<br>
 Go to transaction SICF and search for the following icf node:<br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697138-2515a258-43a4-45f1-84d3-66fb57f1ccee.png"><br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697214-3c0a77a6-b31a-440b-aaec-677af86ce01b.png"><br>
