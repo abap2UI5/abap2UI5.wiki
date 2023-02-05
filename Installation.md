@@ -6,7 +6,14 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 |----------|-------------|
 |https://docs.abapgit.org/guide-online-install.html|https://developers.sap.com/tutorials/abap-environment-abapgit.html|
 
-## 2. Start the abap2ui5 landing page
+## 2. Create a new http endpoint
+|On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
+|----------|-------------|
+|https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48cf135f1afd2b63e10000000a42189d.html?version=7.40.24&locale=en-US|https://developers.sap.com/tutorials/abap-environment-create-http-service.html|
+
+
+
+## 3. Start the ABAP2UI5 landing page
 (1/2) Next we have to find the HTTP Endpoint of the abap2ui5 repository on the system.<br>
 Cloud System (ABAP Cloud):<br>
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/102328295/207576136-971e786c-0e31-4542-a177-812ac1ab649b.png">
