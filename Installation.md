@@ -7,7 +7,7 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 
 ## 2. Create a new http endpoint
 #### ABAP Cloud
-Use this [SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) to create an new http endpoint and copy the following implementation into your handler method:
+Use this [SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) to create a new http endpoint and copy the following implementation into your handler method:
 ```abap
   METHOD if_http_service_extension~handle_request.
 
