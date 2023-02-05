@@ -9,6 +9,7 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 |On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
 |----------|-------------|
 |[SAP Documentation](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48cf135f1afd2b63e10000000a42189d.html?version=7.40.24&locale=en-US)|[SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html)|
+Copy the following implementation into your handler method:
 #### ABAP Cloud:
 ```abap
   METHOD if_http_service_extension~handle_request.
@@ -66,14 +67,14 @@ method if_http_extension~handle_request.
   endmethod.
 ```
 
-## 3. Start the ABAP2UI5 landing page
-Call the http endpoint to see the ABAP2UI5 landing page:<br>
+## 3. Call the ABAP2UI5 landing page
+Use your new http endpoint to see the ABAP2UI5 landing page:<br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
 
 ABAP2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develope your first own ui5 application.
 
-## 3. Develope your first UI5 application
-(1/3) Create a new abap class and use the following sample code:
+## 4. Develope your first UI5 application
+Create a new abap class and use the following sample code:
 
 ``` ABAP
 CLASS z2ui5_cl_app_demo_01 DEFINITION PUBLIC.
@@ -134,10 +135,10 @@ CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
 ENDCLASS.
 
 ```
-[For a more detailed example, you can also use this code](https://github.com/oblomov-dev/abap2ui5/blob/main/src/90/z2ui5_cl_app_demo_02.clas.abap)<br>
-(2/3) Next fill in the classname in the abap2ui5 landing page from above.
+## 4. Call your first UI5 application
+Start the new UI5 App by filling the classname into the ABAP2UI5 landing page.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
-(3/3) A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
+A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/102328295/208121568-a1211ccc-be8c-41f2-834b-da097f165579.png">
 <br>
-Thats all! Now you can start playing around and change for example the view or implement your own logic in the controller. Have fun!
+Cangratulations, you developed your first standalone UI5 application in pure ABAP!
