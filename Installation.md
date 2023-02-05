@@ -73,7 +73,7 @@ Use your new http endpoint to see the ABAP2UI5 landing page:<br>
 
 ABAP2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develope your first own ui5 application.
 
-## 4. Develope your first UI5 application
+## 4. Create your first UI5 application
 Create a new abap class and use the following sample code:
 
 ``` ABAP
@@ -135,7 +135,7 @@ CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
 ENDCLASS.
 
 ```
-## 4. Call your first UI5 application
+## 5. Call your UI5 application
 Start the new UI5 App by filling the classname into the ABAP2UI5 landing page.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
 A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
