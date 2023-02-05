@@ -135,7 +135,7 @@ CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
 ENDCLASS.
 
 ```
-## 5. Call your UI5 application
+## 5. Start your UI5 application
 Start the new UI5 App by filling the classname into the ABAP2UI5 landing page.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/207590198-4a467776-eda0-4005-b33a-1b701ebccb43.png"><br>
 A new app link is generated (url parameter app=<yourclassname>) and you can start your app by clicking this link (Step5).<br>
