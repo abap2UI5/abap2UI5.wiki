@@ -9,22 +9,68 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 |On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
 |----------|-------------|
 |[SAP Documentation](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48cf135f1afd2b63e10000000a42189d.html?version=7.40.24&locale=en-US)|[SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html)|
+#### ABAP Cloud:
+```abap
+  METHOD if_http_service_extension~handle_request.
 
+    z2ui5_cl_http_handler=>client = VALUE #(
+        t_header = request->get_header_fields( )
+        t_param  = request->get_form_fields( )
+        o_body   = z2ui5_cl_hlp_tree_json=>factory( request->get_text( ) )
+     ).
 
+    DATA(lv_resp) = SWITCH #( request->get_method( )
+        WHEN 'GET'  THEN z2ui5_cl_http_handler=>main_index_html( )
+        WHEN 'POST' THEN z2ui5_cl_http_handler=>main_roundtrip( )
+      ).
+
+    response->set_status( 200 ).
+    response->set_text( lv_resp ).
+
+  ENDMETHOD.
+```
+
+#### ABAP Standard:
+```abap
+method if_http_extension~handle_request.
+
+ data lt_header type tihttpnvp.
+    server->request->get_header_fields(
+      changing
+        fields = lt_header
+    ).
+
+    data lt_param type tihttpnvp.
+    server->request->get_form_fields(
+      changing
+        fields             = lt_param
+    ).
+
+    z2ui5_cl_http_handler=>client = VALUE #(
+        t_header = lt_header
+        t_param  = lt_param
+        o_body   = z2ui5_cl_hlp_tree_json=>factory( server->request->get_cdata( ) )
+     ).
+
+    data(lv_resp) = switch #( server->request->get_method( )
+        when 'GET'  then z2ui5_cl_http_handler=>main_index_html( )
+        when 'POST' then z2ui5_cl_http_handler=>main_roundtrip( )
+      ).
+
+    server->response->set_cdata( lv_resp ).
+    server->response->set_status(
+        code          = 200
+        reason        = 'success'
+    ).
+
+  endmethod.
+```
 
 ## 3. Start the ABAP2UI5 landing page
-(1/2) Next we have to find the HTTP Endpoint of the abap2ui5 repository on the system.<br>
-Cloud System (ABAP Cloud):<br>
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/102328295/207576136-971e786c-0e31-4542-a177-812ac1ab649b.png">
-<br>
-On-Premise System (ABAP Standard):<br>
-Go to transaction SICF and search for the following icf node:<br>
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697138-2515a258-43a4-45f1-84d3-66fb57f1ccee.png"><br>
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207697214-3c0a77a6-b31a-440b-aaec-677af86ce01b.png"><br>
-(2/2) Then start the url and the landing page is loaded: <br>
+Call the http endpoint to see the ABAP2UI5 landing page:<br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
 
-The abap2ui5 project is now ready to use. You have two demo applications to get an overview of the functionality of the framework. Next we can start building our first own ui5 application.
+ABAP2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develope your first own ui5 application.
 
 ## 3. Develope your first UI5 application
 (1/3) Create a new abap class and use the following sample code:
