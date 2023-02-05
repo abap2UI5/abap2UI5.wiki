@@ -3,7 +3,7 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 
 |On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
 |----------|-------------|
-|[abapGit Tutorial](https://docs.abapgit.org/guide-online-install.html)|https://developers.sap.com/tutorials/abap-environment-abapgit.html)| tttt |
+|[abapGit Tutorial](https://docs.abapgit.org/guide-online-install.html)|[SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-abapgit.html)|
 
 ## 2. Create a new http endpoint
 |On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
