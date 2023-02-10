@@ -7,4 +7,5 @@ Welcome to the wiki! A lot of helpful information is collected here.
 4. [Debugging & Troubleshooting](https://github.com/oblomov-dev/ABAP2UI5/wiki/Debugging-&-Troublshooting)
 
 ## Documentation
-1. Control Library
+1. [UI5 Library](https://github.com/oblomov-dev/ABAP2UI5/wiki/control-library)
+2. [Technical Background](https://github.com/oblomov-dev/ABAP2UI5/wiki/technical-background)
