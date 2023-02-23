@@ -11,54 +11,49 @@ CLASS z2ui5_cl_app_demo_01 DEFINITION PUBLIC.
     DATA product TYPE string.
     DATA quantity TYPE string.
 
-    DATA check_initialized TYPE abap_bool.
-
+PROTECTED SECTION.
+PRIVATE SECTION.
 ENDCLASS.
 
-CLASS z2ui5_cl_app_demo_01 IMPLEMENTATION.
+CLASS Z2UI5_CL_APP_DEMO_01 IMPLEMENTATION.
 
-  METHOD z2ui5_if_app~on_event.
+  METHOD z2ui5_if_app~controller.
 
-    "set initial values
-    IF check_initialized = abap_false.
-      check_initialized = abap_true.
+    CASE client->get( )-lifecycle_method.
 
-      product = 'tomato'.
-      quantity = '500'.
-    ENDIF.
+      WHEN client->cs-lifecycle_method-on_init.
+        product = 'tomato'.
+        quantity = '500'.
 
 
-    "user event handling
-    CASE client->event( )->get_id( ).
+      WHEN client->cs-lifecycle_method-on_event.
 
-      WHEN 'BUTTON_POST'.
-        "do something
-        client->popup( )->message_toast( |{ product } { quantity } ST - GR successful| ).
+        CASE client->get( )-event.
+
+          WHEN 'BUTTON_POST'.
+            client->display_message_toast( |{ product } { quantity } ST - GR successful| ).
+
+        ENDCASE.
+
+
+      WHEN client->cs-lifecycle_method-on_rendering.
+
+        DATA(view) = client->factory_view( ).
+
+        view->page( title = 'Page title' nav_button_tap = view->_event_display_id( client->get( )-id_prev_app )
+           )->simple_form('Form Title'
+             )->content( 'f'
+                )->title( 'Input'
+                )->label( 'quantity'
+                )->input( view->_bind( quantity )
+                )->label( 'product'
+                )->input( value = product editable = abap_False
+                )->button( text = 'post' press = view->_event( 'BUTTON_POST' ) ).
 
     ENDCASE.
 
   ENDMETHOD.
-
-  METHOD z2ui5_if_app~set_view.
-
-    "define selection screen
-    view->factory_selscreen_page( title = 'My ABAP Application'
-        )->begin_of_block( 'Selection Screen Title'
-            )->begin_of_group( 'Stock Information'
-
-                )->label( 'Product'
-                )->input( product
-
-                )->label( 'Quantity'
-                )->input( quantity
-
-                )->button( text = 'Post Goods Receipt' on_press_id = 'BUTTON_POST'
-       ).
-
-  ENDMETHOD.
-
 ENDCLASS.
-
 ```
 ## 2. Start your application
 Start the new UI5 App by filling the classname into the ABAP2UI5 landing page.
