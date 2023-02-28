@@ -7,5 +7,5 @@ First make sure that debugging is activated:
 
 
 ## Backend/ABAP Troubleshooting
-ABAP2UI5 is based on a single http handler. Set a breakpoint here and check incoming requests and outgoing responses: 
+ABAP2UI5 is based on a single http handler. Set a breakpoint here and check incoming requests and outgoing responses:
 <img width="741" alt="image" src="https://user-images.githubusercontent.com/102328295/221956913-60dcf69b-23a0-4796-976d-fa9d3c6c4fc0.png">
