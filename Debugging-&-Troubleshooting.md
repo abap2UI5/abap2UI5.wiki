@@ -17,7 +17,6 @@ Last you can take a look to the last request, scroll again a little bit up:
 <img width="1193" alt="image" src="https://user-images.githubusercontent.com/102328295/221958947-14b7037d-2b8d-43dc-8daa-561ecb4f2cf9.png">
 Is the triggered event correct? Do you find the values which should be transferred?
 If there are any problems, check the view definition of your app and check the binding mode. If you still have a problem, don't worry, just open an issue that we can try to find a solution.<br>
-<br>
 
 ## Backend/ABAP Troubleshooting
 ABAP2UI5 is based on a single http handler. Set a breakpoint here and check incoming requests and outgoing responses:
