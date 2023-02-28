@@ -1,3 +1,5 @@
+More comfortable troubleshooting is planed for the future, at the moment ABAP2UI5 hides most of the problems.
+
 ## Frontend/Javascript Troubleshooting
 
 First make sure that debugging is activated:
@@ -16,7 +18,6 @@ Last you can take a look to the last request, scroll again a little bit up:
 Is the triggered event correct? Do you find the values which should be transferred?
 If there are any problems, check the view definition of your app and check the binding mode. If you still have a problem, don't worry, just open an issue that we can try to find a solution.<br>
 <br>
-More comfortable troubleshooting is planed for the future, at the moment ABAP2UI5 hides most of the problems.
 
 ## Backend/ABAP Troubleshooting
 ABAP2UI5 is based on a single http handler. Set a breakpoint here and check incoming requests and outgoing responses:
