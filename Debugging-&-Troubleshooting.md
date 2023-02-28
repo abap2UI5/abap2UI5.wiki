@@ -10,11 +10,13 @@ Copy this and go to a xml validator to check if the xml is valid. For example: h
 In addition check if the UI5 View is a valid UI5 view in the BAS.<br>
 Next scroll a little bit up and you can see the rest of the last response:
 <img width="1242" alt="image" src="https://user-images.githubusercontent.com/102328295/221958720-41c32082-447e-4f85-9316-b87176395187.png">
-Does the JSON Model looks correct, check also the view model.<br>
+Does the JSON Model looks correct? Check also the view model.<br>
 Last you can take a look to the last request, scroll again a little bit up:
 <img width="1193" alt="image" src="https://user-images.githubusercontent.com/102328295/221958947-14b7037d-2b8d-43dc-8daa-561ecb4f2cf9.png">
 Is the triggered event correct? Do you find the values which should be transferred?
-If there are any problems, check the view definition of your app. Check the binding mode. If you still have a problem, open an issue that we can fix the bug.
+If there are any problems, check the view definition of your app and check the binding mode. If you still have a problem, don't worry, just open an issue that we can try to find a solution.<br>
+<br>
+More comfortable troubleshooting is planed for the future, at the moment ABAP2UI5 hides most of the problems.
 
 ## Backend/ABAP Troubleshooting
 ABAP2UI5 is based on a single http handler. Set a breakpoint here and check incoming requests and outgoing responses:
