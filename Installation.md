@@ -5,9 +5,15 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 |----------|-------------|
 |[abapGit Tutorial](https://docs.abapgit.org/guide-online-install.html)|[SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-abapgit.html)|
 
-## 2. Create a new http endpoint
+## 2. Create a new HTTP Service
 #### ABAP Cloud
-Use this [SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) to create a new http service and copy the following implementation into your handler method:
+Use this [SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html) to create a new http service.
+#### ABAP Standard:
+Use this [SAP Documentation](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48cf135f1afd2b63e10000000a42189d.html?version=7.40.24&locale=en-US) to create a new http service.
+
+## 3. Implement the new HTTP Service
+Call the ABAP2UI5 framework by copying the following implementation into your handler method:
+#### ABAP Cloud
 ```abap
 METHOD if_http_service_extension~handle_request.
 
@@ -24,9 +30,7 @@ METHOD if_http_service_extension~handle_request.
 
 ENDMETHOD.
 ```
-
 #### ABAP Standard:
-Use this [SAP Documentation](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48cf135f1afd2b63e10000000a42189d.html?version=7.40.24&locale=en-US) to create a new http service and copy the following implementation into your handler method:
 ```abap
 METHOD if_http_extension~handle_request.
 
