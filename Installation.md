@@ -8,7 +8,7 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 ## 2. Create a new HTTP Service
 |On-Premise System (ABAP Standard)|Cloud System (ABAP Cloud)|
 |----------|-------------|
-|[Creating and Configuring ICF Services](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48d182abf6c96745e10000000a421937.html?version=7.40.24&locale=en-US)|[SAP Developer Tutorial](https://developers.sap.com/tutorials/abap-environment-create-http-service.html)|
+|[Creating and Configuring ICF Services](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48d182abf6c96745e10000000a421937.html?version=7.40.24&locale=en-US)|[Create an HTTP Service in SAP BTP ABAP Environment](https://developers.sap.com/tutorials/abap-environment-create-http-service.html)|
 
 ## 3. Developing a new HTTP Request Handler
 Call the ABAP2UI5 framework by copying the following implementation into your handler method:
