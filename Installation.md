@@ -13,7 +13,6 @@ Repository URL: https://github.com/oblomov-dev/abap2ui5.git
 ## 3. Developing a new HTTP Request Handler
 Call the ABAP2UI5 framework by copying the following implementation into your handler method:
 #### ABAP Cloud
-[Developing a HTTP Request Handler](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48d402801904154ee10000000a421937.html?version=7.40.24&locale=en-US)
 ```abap
 METHOD if_http_service_extension~handle_request.
 
@@ -31,6 +30,7 @@ METHOD if_http_service_extension~handle_request.
 ENDMETHOD.
 ```
 #### ABAP Standard:
+[Developing a HTTP Request Handler](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48d402801904154ee10000000a421937.html?version=7.40.24&locale=en-US)
 ```abap
 METHOD if_http_extension~handle_request.
 
