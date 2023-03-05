@@ -10,7 +10,7 @@ For old systems (NW 7.03 to 7.40) use the low syntax [branch](https://github.com
 |[Creating and Configuring ICF Services](https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc00704d0a80e7fbd6803c8adb/48d182abf6c96745e10000000a421937.html?version=7.40.24&locale=en-US)|[Create an HTTP Service in SAP BTP ABAP Environment](https://developers.sap.com/tutorials/abap-environment-create-http-service.html)|
 
 ## 3. Developing a new HTTP Request Handler
-Call the ABAP2UI5 framework by copying the following implementation into your handler method:
+Call the abap2UI5 framework by copying the following implementation into your handler method:
 #### ABAP Cloud
 ```abap
 METHOD if_http_service_extension~handle_request.
@@ -54,8 +54,8 @@ METHOD if_http_extension~handle_request.
 ENDMETHOD.
 ```
 
-## 4. Call the ABAP2UI5 landing page
-Use your new http endpoint to see the ABAP2UI5 landing page:<br>
+## 4. Call the abap2UI5 landing page
+Use your new http endpoint to see the abap2UI5 landing page:<br>
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
 
-ABAP2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develope your first own ui5 application.
+Abap2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develope your first own ui5 application.
