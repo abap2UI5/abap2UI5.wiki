@@ -1,4 +1,4 @@
-Welcome to the ABAP2UI5 wiki! A lot of helpful information is collected here.
+Welcome to the ABAP2UI5 wiki! All information is collected here.
 
 ## Setup
 1. [Installation](https://github.com/oblomov-dev/abap2ui5/wiki/Installation)
