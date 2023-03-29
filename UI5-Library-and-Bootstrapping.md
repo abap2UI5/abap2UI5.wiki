@@ -18,7 +18,7 @@ https://ui5.sap.com/resources/sap-ui-core.js<br>
 You can also choose a specific release:<br>
 https://ui5.sap.com/1.96/resources/sap-ui-core.js
 
-#### SAP License Terms
+## SAP License Terms
 SAP makes some restrictions about bootstrapping from CDN, check this notes:<br>
 * SAP Note [2943781](https://launchpad.support.sap.com/#/notes/2943781)
 * SAP Note [3207822](https://launchpad.support.sap.com/#/notes/3207822)
