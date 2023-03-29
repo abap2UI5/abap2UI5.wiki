@@ -1,14 +1,11 @@
-The framework abap2UI5 is based on a single page index.html, therefore it is not compatible to FLP out of the box.
+The framework abap2UI5 is based on a single page index.html, therefore it is not compatible to FLP out of the box. But it is possible to encapsulate abap2UI5 in a UI5 standard app - instructions are written here.
 
-But it is possible to encapsulate abap2UI5 in a UI5 standard application.
+**This is a proof of concept and there is still work to do, see ISSUE.**
 
-This is a proof of concept and there is still work to do, see ISSUE.
-
-
-# 1 Create a new UI5 Application
+## 1 Create a new UI5 Application
 (use the basic sap ui5 freestyle template)
 
-# 2 Call abap2UI5 in the controller
+## 2 Call abap2UI5 in the controller
 ```javascript
 sap.ui.define([
     "sap/ui/core/mvc/Controller"
@@ -30,7 +27,7 @@ sap.ui.define([
                 var sIFrameId = "iFrameId1";
     
                 var sUrl;
-                sUrl = "/sap/bc/http/sap/y2ui5_http_handler";
+                sUrl = "/sap/bc/http/sap/<your handler>";
     
                 //Set HTML "iFrame" content
                 var sContent =
@@ -49,7 +46,7 @@ sap.ui.define([
     });
 
 ```
-# 3 Adjust the view
+## 3 Adjust the view
 ```javascript
 <mvc:View controllerName="z2ui5.controller.View1"
     xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
@@ -59,5 +56,5 @@ sap.ui.define([
     </Page>
 </mvc:View>
 ```
-# 4 Deploy the new app
+## 4 Deploy the new app
 (deploy to your abap system)
