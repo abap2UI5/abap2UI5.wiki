@@ -1,5 +1,5 @@
 ## 1. Create your first UI5 application
-Create a new abap class and use the following sample code:
+Create a new abap class - for example, use the following sample code:
 
 ``` ABAP
 CLASS z2ui5_cl_app_demo_01 DEFINITION PUBLIC.
