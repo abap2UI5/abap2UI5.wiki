@@ -8,11 +8,10 @@ CLASS z2ui5_cl_app_demo_01 DEFINITION PUBLIC.
 
     INTERFACES z2ui5_if_app.
 
-    DATA product TYPE string.
+    DATA product  TYPE string.
     DATA quantity TYPE string.
+    DATA check_initialized TYPE abap_bool.
 
-PROTECTED SECTION.
-PRIVATE SECTION.
 ENDCLASS.
 
 CLASS Z2UI5_CL_APP_DEMO_01 IMPLEMENTATION.
@@ -21,37 +20,39 @@ CLASS Z2UI5_CL_APP_DEMO_01 IMPLEMENTATION.
 
     CASE client->get( )-lifecycle_method.
 
-      WHEN client->cs-lifecycle_method-on_init.
-        product = 'tomato'.
-        quantity = '500'.
-
-
       WHEN client->cs-lifecycle_method-on_event.
 
-        CASE client->get( )-event.
+        IF check_initialized = abap_false.
+          check_initialized = abap_true.
 
+          product  = 'tomato'.
+          quantity = '500'.
+          RETURN.
+        ENDIF.
+
+        CASE client->get( )-event.
           WHEN 'BUTTON_POST'.
-            client->display_message_toast( |{ product } { quantity } ST - GR successful| ).
+            client->popup_message_toast( |{ product } { quantity } - send to the server| ).
 
         ENDCASE.
 
-
       WHEN client->cs-lifecycle_method-on_rendering.
 
-        DATA(view) = client->factory_view( ).
-
-        view->page( title = 'Page title' nav_button_tap = view->_event_display_id( client->get( )-id_prev_app )
-           )->simple_form('Form Title'
-             )->content( 'f'
-                )->title( 'Input'
-                )->label( 'quantity'
-                )->input( view->_bind( quantity )
-                )->label( 'product'
-                )->input( value = product editable = abap_False
-                )->button( text = 'post' press = view->_event( 'BUTTON_POST' ) ).
-
+        client->factory_view(
+            )->page( title = 'abap2UI5 - First Example'
+            )->simple_form( 'Form Title'
+                )->content( 'f'
+                    )->title( 'Input'
+                    )->label( 'quantity'
+                    )->input( client->_bind( quantity )
+                    )->label( 'product'
+                    )->input(
+                        value   = product
+                        enabled = abap_false
+                    )->button(
+                        text  = 'post'
+                        press = client->_event( 'BUTTON_POST' ) ).
     ENDCASE.
-
   ENDMETHOD.
 ENDCLASS.
 ```
