@@ -24,7 +24,6 @@ CLASS Z2UI5_CL_APP_DEMO_01 IMPLEMENTATION.
 
         IF check_initialized = abap_false.
           check_initialized = abap_true.
-
           product  = 'tomato'.
           quantity = '500'.
           RETURN.
@@ -33,7 +32,6 @@ CLASS Z2UI5_CL_APP_DEMO_01 IMPLEMENTATION.
         CASE client->get( )-event.
           WHEN 'BUTTON_POST'.
             client->popup_message_toast( |{ product } { quantity } - send to the server| ).
-
         ENDCASE.
 
       WHEN client->cs-lifecycle_method-on_rendering.
