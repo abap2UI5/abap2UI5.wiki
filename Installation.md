@@ -55,7 +55,7 @@ ENDMETHOD.
 ```
 
 ## 4. Call the abap2UI5 landing page
-Use your new http endpoint to see the abap2UI5 landing page:<br>
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/207576442-38f44e8d-a8ea-4a6f-a74a-21e7469ac169.png">
-
-Abap2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develope your first own ui5 application.
+Use your new HTTP endpoint to call the abap2UI5 landing page:<br>
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/102328295/228537336-31e16340-801c-4bbf-b563-5f6234191a90.png">
+<br>
+Abap2UI5 is now ready to use. You have some demo applications to get an overview of the functionality of the framework. Next you can develop your first UI5 application.
