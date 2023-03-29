@@ -1,6 +1,6 @@
 Abap2UI5 is based on a single page index.html, therefore it is not compatible to FLP out of the box (FLP replaces the index.html). But it is possible to encapsulate abap2UI5 in a UI5 standard app - instructions are written here:
 
-** !!! This is a proof of concept and there is still work to do, see ISSUE !!! **
+**!!! This is a proof of concept and there is still work to do, see ISSUE !!!**
 
 <img width="800" alt="Bildschirm­foto 2023-03-29 um 10 47 11" src="https://user-images.githubusercontent.com/102328295/228488137-eb32f060-1c69-44c4-8bc1-f09dbce6c216.png">
 
