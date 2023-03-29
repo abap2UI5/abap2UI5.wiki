@@ -3,7 +3,7 @@ Per default abap2UI5 uses the OpenUI5 Library bootstrapping it from the OpenUI5 
 ## OpenUi5 vs. UI5
 OpenUI5 is the OpenSource Library of UI5 - it is free for everyone (also non SAP Customers):
 <br>
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/102328295/228526373-4d1edf27-2d95-4bc2-8683-568d617c0803.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/102328295/228526373-4d1edf27-2d95-4bc2-8683-568d617c0803.png">
 <br>
 Besides that the OpenUI5 Control Library is a bit smaller, check out the differences [here.](https://help.sap.com/docs/UI_ADD-ON_FOR_SAP_NETWEAVER_20/b4b7cba328bc480d9b373c7da9335537/5982a9734748474aa8d4af9c3d8f31c0.html?)<br><br>
 **When you are a SAP Customer you can use UI5 to make sure you can use all available controls, when you are non SAP Customer or not sure about your license, just stay with OpenUI5.**
