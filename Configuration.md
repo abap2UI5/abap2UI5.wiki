@@ -15,7 +15,6 @@ The following default parameter are used:
 An example for changing the configuration looks like this:
 ```abap
     DATA(lv_resp) = ``.
-
     CASE request->get_method( ).
 
       WHEN 'GET'.
@@ -37,5 +36,5 @@ An example for changing the configuration looks like this:
     response->set_status( 200 )->set_text( lv_resp ).
 ```
 
-You can influence the parameter via source code and also read customizing at this position. To synchronize the abap2UI5 Apps with all other UI5 Apps in your system, read the sap customizing and call the method 'main_index_html' with its parameters:
+You can change the parameter via source code and also read the sap customizing at this position. To synchronize the abap2UI5 Apps with all other UI5 Apps in your system, read the following customizing and call the method 'main_index_html' with its parameters:
 ![bild1](https://user-images.githubusercontent.com/102328295/228519154-7938e4eb-c582-41e5-8e87-1d6ecf3c6c85.png)
