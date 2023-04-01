@@ -27,9 +27,6 @@ sap.ui.define([
                 //Get apphandler
                 var oPage = this.getView().byId("page");
                 var sIFrameId = "iFrameId1";
-    
-                
-                sUrl = "/sap/bc/http/sap/<your handler>";
                  
                 //Get ABAP2UI5 app ID
 		var sAppId;
@@ -67,7 +64,8 @@ sap.ui.define([
     xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
     xmlns="sap.m">
     <Page id="page" showHeader="false">
-        <content />
+        <content>Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showIcon="true" showCloseButton="false" class="sapUiMediumMarginBottom" visible="false"/>
+        </content>
     </Page>
 </mvc:View>
 ```
