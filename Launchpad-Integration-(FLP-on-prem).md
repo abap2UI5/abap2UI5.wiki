@@ -28,9 +28,22 @@ sap.ui.define([
                 var oPage = this.getView().byId("page");
                 var sIFrameId = "iFrameId1";
     
-                var sUrl;
+                
                 sUrl = "/sap/bc/http/sap/<your handler>";
-    
+                 
+                //Get ABAP2UI5 app ID
+		var sAppId;
+	        if (!this.oStartupParameters.appid) {
+			var oMessageStrip = this.getView().byId("messageStripId");
+			oMessageStrip.setVisible(true);
+			return;
+		} else {
+			sAppId = this.oStartupParameters.appid[0];
+		}
+
+                var sUrl;
+                sUrl = "/sap/bc/http/sap/<your handler>?app=" + sAppId;
+
                 //Set HTML "iFrame" content
                 var sContent =
                     '<iframe id="' + sIFrameId + '" height="98%" width="100%" frameborder="0" src="' + sUrl + '" ></iframe>';
