@@ -64,10 +64,13 @@ sap.ui.define([
     xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
     xmlns="sap.m">
     <Page id="page" showHeader="false">
-        <content>Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showIcon="true" showCloseButton="false" class="sapUiMediumMarginBottom" visible="false"/>
+        <content>Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showIcon="true"/>
         </content>
     </Page>
 </mvc:View>
 ```
 ### 4 Deploy the new app
 (deploy to your abap system)
+
+### 5 Configure your FLP
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/102328295/229274313-0363c430-ed04-483a-8ad3-e4820ae19b89.png">
