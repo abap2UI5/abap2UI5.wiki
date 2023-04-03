@@ -20,7 +20,8 @@ sap.ui.define([
 
         return Controller.extend("z2ui5.controller.View1", {
             onInit: function () {
-
+                //Get startup parameters from the FLP target mapping 
+                this.oStartupParameters = this.getView().getParent().getComponentData().startupParameters;
             },
 
             onAfterRendering: function () {
@@ -64,7 +65,7 @@ sap.ui.define([
     xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
     xmlns="sap.m">
     <Page id="page" showHeader="false">
-        <content>Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showIcon="true"/>
+        <content>id="messageStripId" text="Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showCloseButton="false" showIcon="true"/>
         </content>
     </Page>
 </mvc:View>
