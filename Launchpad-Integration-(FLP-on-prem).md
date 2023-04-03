@@ -65,7 +65,7 @@ sap.ui.define([
     xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
     xmlns="sap.m">
     <Page id="page" showHeader="false">
-        <content><MessageStrip id="messageStripId" text="Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showCloseButton="false" showIcon="true"/>
+        <content><MessageStrip id="messageStripId" text="Please maintain a Application ID (appid) in your FLP target mapping{i18n>ErrorMessage}" type="Error" showCloseButton="false" showIcon="true" visible="false"/>
         </content>
     </Page>
 </mvc:View>
