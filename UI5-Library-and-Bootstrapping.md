@@ -1,7 +1,7 @@
 Per default abap2UI5 uses the OpenUI5 Library bootstrapping it from the OpenUI5 CDN. You can change this configuration [here.](https://github.com/oblomov-dev/abap2ui5/wiki/Configuration)
 
 ## OpenUi5 vs. UI5
-OpenUI5 is the OpenSource Library of UI5, you can check all differences between UI5 and OpenUI5 [here.](https://help.sap.com/docs/UI_ADD-ON_FOR_SAP_NETWEAVER_20/b4b7cba328bc480d9b373c7da9335537/5982a9734748474aa8d4af9c3d8f31c0.html?)<br>
+OpenUI5 is the OpenSource Library of UI5 (with a reduced control library), you can check all differences between UI5 and OpenUI5 [here.](https://help.sap.com/docs/UI_ADD-ON_FOR_SAP_NETWEAVER_20/b4b7cba328bc480d9b373c7da9335537/5982a9734748474aa8d4af9c3d8f31c0.html?)<br>
 
 ## Bootstrapping
 #### On-Premise Scenario
