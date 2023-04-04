@@ -11,6 +11,6 @@ In this case you can bootstrap the UI5 library from your local system. Find out 
 In a Cloud scenario, SAP gives a few recommendations concerning bootstrapping, you can find more information [here.](https://sapui5.hana.ondemand.com/sdk/#/topic/2d3eb2f322ea4a82983c1c62a33ec4ae.html)
 
 ## SAP License Terms
-Be aware of the SAP license terms, when using UI5 and bootstrapping or CDN:<br>
+Be aware of the SAP license terms, when using UI5 or bootstrapping from CDN:<br>
 * SAP Note [2943781](https://launchpad.support.sap.com/#/notes/2943781)
 * SAP Note [3207822](https://launchpad.support.sap.com/#/notes/3207822)
