@@ -12,9 +12,8 @@ Besides that the OpenUI5 Control Library is a bit smaller, check out the differe
 SAPUI5 is not a separate SAP product with a separate license. It's integrated in the following products: <br>
 * SAP HANA, SAP Cloud Platform<br>
 * SAP NetWeaver 7.4 or higher (included in the UI technologies (SAP_UI) component)<br>
-* User interface add-on for SAP NetWeaver for SAP NetWeaver Application Server 7.3x<br>
-<br>
-**When when you are non-SAP-Customer or not sure about your license, just stay with OpenUI5.**
+* User interface add-on for SAP NetWeaver for SAP NetWeaver Application Server 7.3x<br><br>
+**When you are non-SAP-Customer or not sure about your license, just stay with OpenUI5.**
 
 ## Bootstrapping
 #### On-Premise Scenario
