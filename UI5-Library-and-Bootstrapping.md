@@ -6,10 +6,11 @@ OpenUI5 is the OpenSource Library of UI5 - it is free for everyone (also non SAP
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/102328295/228526373-4d1edf27-2d95-4bc2-8683-568d617c0803.png">
 <br>
 Besides that the OpenUI5 Control Library is a bit smaller, check out the differences [here.](https://help.sap.com/docs/UI_ADD-ON_FOR_SAP_NETWEAVER_20/b4b7cba328bc480d9b373c7da9335537/5982a9734748474aa8d4af9c3d8f31c0.html?)<br>
-<br>
-SAPUI5 is not a separate SAP product with a separate license. It's integrated in the following products:
-SAP HANA, SAP Cloud Platform, SAP NetWeaver 7.4 or higher (included in the UI technologies (SAP_UI) component), User interface add-on for SAP NetWeaver for SAP NetWeaver Application Server 7.3x.
 
+
+## License
+SAPUI5 is not a separate SAP product with a separate license. It's integrated in the following products: <br>
+SAP HANA, SAP Cloud Platform, SAP NetWeaver 7.4 or higher (included in the UI technologies (SAP_UI) component), User interface add-on for SAP NetWeaver for SAP NetWeaver Application Server 7.3x.
 **When when you are non-SAP-Customer or not sure about your license, just stay with OpenUI5.**
 
 ## Bootstrapping
